@@ -34,12 +34,12 @@
   "companies": null
  },
  "立川市": {
-  "pdfs": 50,
-  "cases": 187,
-  "withBidders": 159,
-  "withPrice": 160,
-  "withDate": 160,
-  "construction": 160,
+  "pdfs": 51,
+  "cases": 188,
+  "withBidders": 160,
+  "withPrice": 161,
+  "withDate": 161,
+  "construction": 161,
   "unreadable": [],
   "noBidders": [
    "https://www.city.tachikawa.lg.jp/_res/projects/default_project/_page_/001/028/526/1007koujikeiikekka.pdf",
@@ -72,10 +72,10 @@
   "国立市|空調・給排水": 4,
   "立川市|建築": 17,
   "立川市|その他": 7,
-  "立川市|舗装・道路": 8,
+  "立川市|舗装・道路": 9,
   "立川市|空調・給排水": 7,
   "立川市|下水道": 5,
-  "立川市|電気": 11,
+  "立川市|電気": 10,
   "立川市|公園・造園": 6,
   "立川市|土木": 1
  }
